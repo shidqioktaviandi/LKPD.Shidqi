@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=., initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let nama = prompt("masukan nama");
+let Film = Number(prompt("masukan film \n 1.Petualangan Galaksi \n 2.Misteri malam \n 3.Pahlawan Nusantara \n 4.Dunia Fantasi"));
+let jenisstudio = Number(prompt("masukan jenis studio \n 1.Reguler \n 2.Premium \n 3.VIP "));
+let jumlahtiket = Number(prompt("masukan jumlah tiket"));
+let biaya = prompt("masukan biaya (debit/tunai/E-Wallet)");
+let namastudio = 0;
+let diskon = 0;
+let biayatambahan = 0;
+
+
+let harga = 0;
+let diskontambahan = 0;
+
+// Harga film //
+switch (Film) {
+    case 1: "Petualangan Galaksi"
+        harga = 35000;
+        break;
+    case 2: "Misteri Malam"
+        harga = 40000;
+        break;
+    case 3: "Pahlawan Nusantara"
+        harga = 30000;
+        break;
+    case 4: "Dunia Fantasi"
+        harga = 45000;
+        break;
+    default: "film tidak diketahui"
+        harga = 0;
+        break;
+}
+
+// Jenis studio //
+switch (jenisstudio) {
+    case 1: "reguler"
+        biayatambahan = 0;
+        break;
+    case 2: "premium"
+        biayatambahan = 20000;
+        break;
+    case 3: "VIP"
+        biayatambahan = 40000;
+        break;
+    default:
+        biayatambahan = 0;
+        break;
+}
+
+// Menghitung subtotal //
+let subtotal = (harga + biayatambahan) * jumlahtiket;
+
+// Diskon tiket 10% jika membeli minimal 5 tiket //
+if (jumlahtiket >= 5) {
+    diskon = subtotal * 0.1;
+} else {
+    diskon = 0;
+}
+
+// Diskon tambahan Rp25.000 jika subtotal minimal Rp300.000 //
+if (subtotal >= 300000) {
+    diskontambahan = 25000;
+} else {
+    diskontambahan = 0;
+}
+
+// Total diskon //
+let total_diskon = diskon + diskontambahan;
+
+// Biaya layanan //
+let biaya_layanan = jumlahtiket * 3000;
+
+// Biaya pembayaran //
+switch (biaya) {
+    case "debit":
+        biaya = 5000;
+        break;
+    case "tunai":
+        biaya = 0;
+        break;
+    case "E-Wallet":
+        biaya = 2000;
+        break;
+    default:
+        biaya = 0;
+        break;
+}
+
+// Total harga setelah diskon dan biaya //
+let totalHarga = subtotal - total_diskon + biaya_layanan + biaya;
+
+// Struk pemesanan //
+alert ( "=====STRUK PEMESANAN TIKET CINEMAX=====\n" +
+    "Nama: " + nama + "\n" +
+    "Film: " + Film + "\n" +
+    "Jenis studio: " + jenisstudio + "\n" +
+    "Jumlah tiket: " + jumlahtiket + "\n" +
+
+    "Subtotal: Rp" + subtotal + "\n" +
+    "Total diskon: Rp" + total_diskon + "\n" +
+    "Biaya layanan: Rp" + biaya_layanan + "\n" +
+    "Biaya tambahan: Rp" + biaya + "\n" +
+
+    "Total bayar: Rp" + totalHarga
+);
+    </script>
+</body>
+</html>

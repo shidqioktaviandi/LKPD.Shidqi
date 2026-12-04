@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //     function hitungNilai(){
+    //     let PABP = Number (prompt("Masukkan nilai PABP"))
+    //     let MTK = Number (prompt("Masukkan nilai MTK"))
+    //     let DPK = Number (prompt("Masukkan nilai DPK"))
+    //     let ratarata = (PABP + MTK + DPK) / 3
+    //     if (ratarata > 80 && ratarata < 100){
+    //         return "A"
+    //     } else if (ratarata > 75 && ratarata < 79){
+    //         return "B"
+    //     } else if (ratarata > 65 && ratarata < 74){
+    //         return "C"
+    //     } else if (ratarata > 45 && ratarata < 64){
+    //         return "D"
+    //     } else if (ratarata > 0 && ratarata < 44){
+    //         return "E"
+    //     } else {
+    //         return "nilai tidak valid"
+    //     }
+    // }
+    // alert(hitungNilai())
+
+    // soal 2
+    
+// function dataPegawai() {
+//     let kode = prompt("Masukan kode pegawai"); // 22505197803
+
+//     let golongan = kode.substring(0, 1);
+//     let tanggal = kode.substring(1, 3);
+//     let bulan = kode.substring(3, 5);
+//     let tahun = kode.substring(5, 9);
+//     let kodeidentitas = kode.substring(9, 11);
+
+//     // switch bulan
+//     function namaBulan(bulan) {
+//         switch (bulan) {
+//             case "01":
+//                 return "Januari";
+//             case "02":
+//                 return "Februari";
+//             case "03":
+//                 return "Maret";
+//             case "04":
+//                 return "April";
+//             case "05":
+//                 return "Mei";
+//             case "06":
+//                 return "Juni";
+//             case "07":
+//                 return "Juli";
+//             case "08":
+//                 return "Agustus";
+//             case "09":
+//                 return "September";
+//             case "10":
+//                 return "Oktober";
+//             case "11":
+//                 return "November";
+//             case "12":
+//                 return "Desember";
+//             default:
+//                 return "Bulan tidak valid";
+//         }
+//     }
+
+//     bulan = namaBulan(bulan);
+
+//     alert(
+//         "===Data Pegawai===" + "\n" +
+//         "Golongan : " + golongan + "\n" +
+//         "Tanggal : " + tanggal + "\n" +
+//         "Bulan : " + bulan + "\n" +
+//         "Tahun : " + tahun + "\n" +
+//         "Kode Identitas : " + kodeidentitas
+//     );
+// }
+
+// dataPegawai();
+
+
+// soal 3
+//Soal 3
+// Diberikan suatu data waktu dalam bentuk hh:mm:ss, dengan hh adalah jam, mm adalah menit, dan ss adalah
+// detik. Buatlah flowchart untuk menampilkan data waktu tersebut setelah ditambahkan 1 detik.
+
+// Data Waktu Setelah penambahan 1
+// detik
+// 02:13:23 02:13:24
+// 02:13:59 02:14:00
+// 02:59:59 03:00:00
+// 23:59:59 00:00:00
+
+function perhitunganjam() {
+    let jam = Number(prompt("Masukkan jam"));
+    let menit = Number(prompt("Masukkan menit"));
+    let detik = Number(prompt("Masukkan detik"));
+
+    detik = detik + 1;
+
+    if (detik >= 60) {
+        detik = 0;
+        menit = menit + 1;
+    }
+    if (menit >= 60) {
+        jam = jam + Math.floor(menit / 60);
+        menit = menit % 60;
+    }
+    if (jam >= 24) {
+        jam = 0;
+    }
+    if (jam < 10) {
+        jam = "0" + jam;
+    }
+    if (menit < 10) {
+        menit = "0" + menit;
+    }
+    if (detik < 10) {
+        detik = "0" + detik;
+    }
+    alert("hasil waktu: " + jam + ":" + menit + ":" + detik);
+}
+
+perhitunganjam();
+
+
+
+
+
+
+
+    
+
+    
+    </script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // no1 lpkd for //
+        // kendaraan = nama =>{
+        // for (let mobil = 0; mobil <= 50; mobil++){
+
+        //     console.log (`jumlah ${mobil} nama angkanya ${nama}`)
+        // }
+        // }
+        // kendaraan("angka baru")
+        // while //
+    //     bilangan = () => {
+    //     let angka = 0; // variabel mulai
+    //     while(angka <= 20){ // kondisi berhenti
+    //         console.log (`cetak angka ${angka}`) //output
+    //         angka++; // ingkrement
+    //     }
+    // }
+    // bilangan()
+
+    // do while //
+//     function makanan (rasa, jumlah=10) {
+//     let donat = 1 // mulai
+//     do {
+//         document.write (`enak ${donat} ${rasa} pembelian ${jumlah}<br/>`) // output
+//         donat+=2 // looping
+//     } while (donat <= 10) // stop
+// } makanan ("banget")
+
+        // no 3 menggunakan for ganjil genap//
+        // function ganjilgenap(){
+        //     let angka = Number(prompt("masukkan jumlah angka"))
+        //     for(angka; angka <10; angka++){
+        //         if (angka % 2 == 0){
+        //             return ("genap" + angka)
+        //         } else {
+        //             return ("ganjil" + angka)
+        //         }
+        //     }
+        // } alert (ganjilgenap())
+
+        // while no 3 //
+        // function bilangan (){
+        //     let angka = Number(prompt("masukkan angka"))
+        //     while(angka <= 10){
+        //         if(angka % 2 == 0){
+        //             alert (`cetak genap ${angka}`)
+        //         } else {
+        //             alert (`cetak ganjil ${angka}`)
+        //         }
+        //         angka++
+        //     }
+        // }bilangan()
+
+        // do while no 3 //
+        // bilangan = (tol) => {
+        //     let angka = Number(prompt("masukan angka"))
+        //     do {
+        //         if (angka % 2 != 0 && tol == 'tol dibuka'){
+        //             alert ("cetak ganjil" + angka + tol)
+        //         } else {
+        //             alert ("cetak genap" + angka + "tol ditutup")
+        //         }
+        //         angka++
+        //     } while (angka < 15)
+        // }
+        // bilangan("tol dibuka")
+
+        // tahun kabisat //
+        //  function kabisat (){
+        //     let tahun = Number(prompt("masukkan tahun"))
+        //     for (tahun; tahun <= 2026; tahun++){
+        //         if (tahun % 4 == 0){
+        //             console.log(`tahun kabisat ${tahun}`)
+        //         } else if (tahun % 100 == 0 && tahun % 400 == 0){
+        //             console.log(`tahun kabisat ${tahun}`)
+        //         } else {
+        //             console.log(`bukan tahun kabisat ${tahun}`)
+        //         }
+        //     }
+        //  } 
+        //  kabisat() 
+
+        function tahun (){
+            let angka = Number(prompt("masukan tahun"))
+            for (angka = 1600; angka <= 2025; angka++){
+                if (angka % 4 == 0){
+                    if (angka % 100 != 0){
+                        console.log(angka + "tahun kabisat")
+                    } else if (angka % 400 == 0){
+                        console.log(angka + "tahun kabisat")
+                    } else {
+                        console.log(angka + "bukan tahun kabisat")
+                    }
+                }
+            }
+        }
+        tahun()
+
+        // while //
+        
+
+        // do while //
+        
+    </script>
+</body>
+</html>

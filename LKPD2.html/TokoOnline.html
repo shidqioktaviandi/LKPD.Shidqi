@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let totalBelanja = Number (prompt("masukan total belanja"))
+        let statusMember = prompt ("masukan member");
+        let diskon = 0;
+        let metodePembayaran = prompt ("masukkan metode pembayaran")
+        let biayaAdmin = 0;
+        // perhitungan diskon number//
+        if (statusMember == "GOLD"){
+          if   (totalBelanja >= 30000){
+
+            }else {
+                diskon = 0.15;
+            }
+        }else if (statusMember == "SILVER"){
+            diskon = 0.1;
+        } else {
+            diskon = 0.05;
+        }
+
+    // potongan harga //
+    let jumlahDiskon = totalBelanja * diskon;
+    let totalSetelahDiskon = totalBelanja - jumlahDiskon;
+
+    // switch case metode pembayaran //
+    switch (metodePembayaran){
+        case "E-Wallet":
+            biayaAdmin = 1000;
+            break;
+        case "Transfer":
+            biayaAdmin = 2500;
+            break;
+        case "Kartu Kredit":
+            biayaAdmin = 5000;
+            break;
+        default:
+            biayaAdmin = 0;
+            break;
+    }
+    // total semua pembayaran //
+    let totalPembayaranAkhir = totalSetelahDiskon + biayaAdmin;
+
+    alert ("===== Struk Belanja ===== \n" +
+           "Diskon Member / Non Member \n" + jumlahDiskon +
+           "Biaya Admin \n" + biayaAdmin +
+           "Total harga yang harus dibayar \n" + totalPembayaranAkhir
+);
+    </script>
+</body>
+</html>

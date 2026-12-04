@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKPD PPLG #</title>
+</head>
+<body>
+    <script>
+        // // soal 1
+        // function hitungharga (){
+        // let kg = Number(prompt("masukkan berat buah jeruk dalam kg?"));
+        // let harga = kg * 10 * 500
+        // let diskon = harga * 0.05
+        // let hargasetelahdiskon = harga - diskon
+        // let output = `Total harga sebelum diskon: ${harga} \n
+        // Total diskon: ${diskon} \n
+        // Total setelah diskon: ${hargasetelahdiskon}`
+        // return output
+        // }  
+        // alert (hitungharga())
+
+    //     // soal 2
+    //     function hitungAngka (angka) {
+    //     angka = Number(prompt("Masukan bilangan bulat"))
+    //     let satuan = angka % 10 
+    //     let puluhan = Math.floor ((angka % 100 )/10)
+    //     let ratusan = Math.floor ((angka % 1000)/100)
+    //     return ` ${ratusan} ${puluhan} ${satuan}` 
+    // }
+    // alert (hitungAngka())
+
+    // soal 3
+
+    let suhu = Number (prompt("masukkan suhu"))
+    function hitungsuhu (){
+    let celcius = (suhu - 32)/ 1.8
+        if (celcius > 300){
+            return `panas`
+        } else if (celcius < 250){
+            return `dingin`
+        } else {
+            return `normal`
+        }
+    }
+    alert (hitungsuhu())
+    
+
+        
+    </script>
+</body>
+</html>

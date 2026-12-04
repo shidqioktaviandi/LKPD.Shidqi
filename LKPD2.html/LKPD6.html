@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//     let jumlahJuara = 0;
+
+//     for (let i = 1; i <= 15; i++) {
+//         alert("Data Siswa ke-" + i);
+
+//     let nama = prompt("Masukkan nama siswa:");
+
+//     let mtk = Number(prompt("Masukkan nilai MTK:"));
+//     let indo = Number(prompt("Masukkan nilai INDO:"));
+//     let ingg = Number(prompt("Masukkan nilai INGG:"));
+//     let dpk = Number(prompt("Masukkan nilai DPK:"));
+//     let agama = Number(prompt("Masukkan nilai Agama:"));
+
+//     let kehadiran = Number(prompt("Masukkan persentase kehadiran:"));
+
+//     let total = mtk + indo + ingg + dpk + agama;
+//     let rataRata = total / 5;
+
+//     if (total >= 475 && kehadiran == 100) {
+//         alert(
+//             nama + " Memenuhi syarat juara kelas!" +
+//             "\nTotal nilai: " + total +
+//             "\nRata-rata: " + rataRata +
+//             "\nKehadiran: " + kehadiran + "%"
+//         );
+
+//         jumlahJuara++;
+//     } else {
+//         alert(nama + " Tidak memenuhi syarat juara kelas.");
+//     }
+// }
+    
+// alert("Jumlah siswa yang memenuhi syarat juara: " + jumlahJuara);
+
+    // no 2 //
+    // function penjualantiket(){
+    // let hargaVIP = 50000; 
+    // let hargaEksekutif = 40000; 
+    // let hargaEkonomi = 20000; 
+
+    // let tiketVIP = Number(prompt("Masukkan jumlah tiket VIP yang terjual (maks 50):"));
+    // let tiketEksekutif = Number(prompt("Masukkan jumlah tiket Eksekutif yang terjual (maks 50):"));
+    // let tiketEkonomi = Number(prompt("Masukkan jumlah tiket Ekonomi yang terjual (maks 50):"));
+    // if(tiketVIP > 50 || tiketEksekutif > 50 || tiketEkonomi > 50) {
+    //     alert("Jumlah tiket yang terjual tidak boleh melebihi 50 per kelas.");
+    // } else {
+    //     let totalTiket = tiketVIP + tiketEksekutif + tiketEkonomi;
+
+    //     // Hitung keuntungan per kelas
+    //     let keuntunganVIP = 0;
+    //     if (tiketVIP >= 35) {
+    //         keuntunganVIP = tiketVIP * hargaVIP * 0.25;
+    //     } else if (tiketVIP >= 20) {
+    //         keuntunganVIP = tiketVIP * hargaVIP * 0.15;
+    //     } else {
+    //         keuntunganVIP = tiketVIP * hargaVIP * 0.05;
+    //     }
+
+    //     let keuntunganEksekutif = 0;
+    //     if (tiketEksekutif >= 40) {
+    //         keuntunganEksekutif = tiketEksekutif * hargaEksekutif * 0.20;
+    //     } else if (tiketEksekutif >= 20) {
+    //         keuntunganEksekutif = tiketEksekutif * hargaEksekutif * 0.10;
+    //     } else {
+    //         keuntunganEksekutif = tiketEksekutif * hargaEksekutif * 0.02;
+    //     }
+
+    //     let keuntunganEkonomi = tiketEkonomi * hargaEkonomi * 0.07;
+
+    //     let totalKeuntungan = keuntunganVIP + keuntunganEksekutif + keuntunganEkonomi;
+
+    //     alert(
+    //         "=== HASIL PENJUALAN TIKET ===\n" +
+    //         "Keuntungan VIP: Rp " + keuntunganVIP.toLocaleString() + "\n" +
+    //         "Keuntungan Eksekutif: Rp " + keuntunganEksekutif.toLocaleString() + "\n" +
+    //         "Keuntungan Ekonomi: Rp " + keuntunganEkonomi.toLocaleString() + "\n" +
+    //         "Total Keuntungan: Rp " + totalKeuntungan.toLocaleString() + "\n" +
+    //         "Total Tiket Terjual: " + totalTiket
+    //     );
+    // }
+    // }
+    // penjualantiket();
+
+    // no 1//
+    let rata2 = 0
+    let kehadiran = Number(prompt("masukan persen"))
+    let mtk = Number(prompt("masukan nilai mtk"))
+    let indo = Number(prompt("masukan nilai indo"))
+    let dpk = Number(prompt("masukan nilai dpk"))
+    let m = Number(prompt("masukan nilai mtk"))
+    function data (){
+        for(nilai = 0; nilai <= 15; nilai++){
+            let nilai = Number(prompt("masukan nilai"))
+        }
+        rata2 += nilai
+
+        if (rata2 > 475 && kehadiran == 100){
+            alert ("juara kelas")
+        } else {
+            alert ("belajar lagi")
+        }
+    }
+
+    </script>
+</body>
+</html>
